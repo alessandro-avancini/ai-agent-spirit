@@ -1,0 +1,20 @@
+# --- Core Libraries ---
+python-dotenv
+transformers
+torch
+sentence-transformers
+# --- API Wrappers ---
+google-generativeai
+openai
+# --- Knowledge Base (Vector DB) ---
+chromadb
+pypdf
+# --- Database (Conversation History) ---
+SQLAlchemy
+# --- Local LLM (Choose one or more) ---
+# llama-cpp-python
+# ctransformers
+# --- I/O Handlers (Optional for Voice) ---
+# SpeechRecognition
+# pyttsx3
+# pyaudio
